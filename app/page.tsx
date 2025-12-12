@@ -138,13 +138,12 @@ export default function Home() {
               I grow your brand while you sleep.
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-              I build social machines that run while you sleep: data-driven
-              strategies, thumb-stopping creatives, and community conversations
-              that convert. From beauty counters to real-estate listings, food
-              platters to podcast mics, I’ve helped founders reclaim their time
-              and amplify their voice without sounding like everyone else. Your
-              page grows, your inbox dings, and you stay focused on the bigger
-              picture.
+              I help brands show up consistently online, keeping them running
+              even while you sleep From beauty brands to real estate, to food
+              businesses to podcasts and so much more. I have helped founders
+              take back their time and show up with a voice that feels true to
+              them, not like everyone else. Your page grows, your inbox is
+              buzzes , and you get to stay focused on building your own brand.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a

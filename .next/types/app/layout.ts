@@ -1,4 +1,4 @@
-// File: /Users/mummynkem/Downloads/dpl_7xMqdws293ANusxkgxjKVWwbyCqF/src/app/layout.tsx
+// File: /Users/mummynkem/Documents/Best Port/src2/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
