@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "headline": "I turn scrolls into sales.",
+    "subheadline": "Olukoju BestChoice | Social Media Strategist | Mass-Comm BSc",
+    "ctaPrimary": "Let's talk growth →",
+    "ctaSecondary": "Download CV ↓",
+    "cvLink": "https://drive.google.com/file/d/1ZU6VhNzuEutGrdsEnox_J-uP146i8pM_/view?usp=sharing"
+  },
+  "about": {
+    "heading": "Clarity, creativity, consistency—on every feed.",
+    "body": "I build social machines that run while you sleep: data-driven strategies, thumb-stopping creatives, and community conversations that convert. From beauty counters to real-estate listings, food platters to podcast mics, I've helped founders reclaim their time and amplify their voice without sounding like everyone else. Your page grows, your inbox dings, and you stay focused on the bigger picture."
+  },
+  "competencies": [
+    "Paid Social & Campaign Management",
+    "Content Strategy & Editorial Planning",
+    "Brand Messaging & Audience Engagement",
+    "Creative Copywriting + Visual Storytelling",
+    "Analytics & Performance Optimisation"
+  ],
+  "results": [
+    { "value": 9, "label": "active accounts managed end-to-end", "suffix": "" },
+    { "value": 47, "label": "average increase in qualified reach (last 6 mo)", "suffix": "%" },
+    { "value": 3.2, "label": "ROAS across paid campaigns", "suffix": "×" },
+    { "value": 0, "label": "missed launch days in 24 months", "suffix": "" }
+  ],
+  "testimonials": [
+    {
+      "quote": "BestChoice absolutely crushed it. I didn't lift a finger—my profiles just grew. Friends, family and clients started noticing. Set it and forget it? More like set it and watch it soar.",
+      "author": "Adedoyin Omotara",
+      "title": "Founder & Coach"
+    }
+  ],
+  "services": [
+    {
+      "title": "Done-For-You Management",
+      "bullets": ["Content creation & scheduling", "Community management", "Performance tracking", "Monthly reporting"]
+    },
+    {
+      "title": "Launch Campaigns",
+      "bullets": ["Campaign strategy", "Creative development", "Ad optimization", "Launch support"]
+    },
+    {
+      "title": "Content Sprints",
+      "bullets": ["30-day content calendar", "Visual asset creation", "Copywriting", "Hashtag research"]
+    },
+    {
+      "title": "Ad Audit & Optimisation",
+      "bullets": ["Performance analysis", "Audience insights", "Creative recommendations", "ROI optimization"]
+    }
+  ],
+  "process": [
+    { "step": "1", "title": "Discover", "desc": "audit, benchmarks, voice workshop", "week": "Week 1" },
+    { "step": "2", "title": "Deploy", "desc": "calendar, creatives, automations live", "week": "Week 2" },
+    { "step": "3", "title": "Dominate", "desc": "weekly data loops, A/B tests, scaling", "week": "Ongoing" }
+  ],
+  "cta": {
+    "heading": "Ready to hand over the hashtags?",
+    "subheading": "Book a free 20-minute strategy call… even if we never work together."
+  },
+  "footer": {
+    "tagline": "Clarity-driven socials for your personal brands",
+    "phone": "+234 811 775 6100",
+    "email": "sunshinesocialss@gmail.com",
+    "instagram": "@thesunshinesocials_",
+    "cvLink": "https://drive.google.com/file/d/1ZU6VhNzuEutGrdsEnox_J-uP146i8pM_/view?usp=sharing"
+  }
+}
